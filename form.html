@@ -3,31 +3,150 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Form validation</title>
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script src="script.js"></script>
+
+        <title> Create Account | Registration </title>
+
+        <!--Link to external CSS file-->
+        <link rel="stylesheet" href="style.css">
+
+        <!--Link to external css-->
+        <script src="script.js" defer></script>
     </head>
-    <body class="bg-gray-100 flex"> 
-        <div>
-            <h2> Register here</h2>
-        </div>
+    <body> 
 
-        <div>
-            <form onsubmit="return checkdata()" action="">
+        <!--Main registration container-->
+        <main class="registration-card">
 
-                <label for="name"> Enter your name: </label><br>
-                <input type="text" id="name" name="name" placeholder="John Doe">
-                <p id="usernameError" style="color: red; font-size: 12px;"></p>
+            <!--Registration-card-->
+            <div class="registration-card">
 
-                <label> Enter email address:</label><br>
-                <input type="text" id="email" name="email" placeholder="abc@gmail.com">
-                <p id="emailError" style="color: red; font-size: 12px;"></p>
+                <!--Header section-->
+                <div class="form-header">
+                    <div class="logo-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
 
-                <input type="submit" value="Submit">
-                <input type="reset" value="Reset">
+                    <h1>Create an Account</h1>
 
-            </form>
-        </div>
+                    <p>Register below to create your personal account</p>
+                </div>
+
+                <!--Registration form-->
+                <form id="registrationForm" novalidate>
+
+                    <!--Personal Information-->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+
+                        <div class="form-row">
+
+                            <!--First Name-->
+                            <label for="firstname">First Name</label>
+
+                            <input type="text"
+                                id="firstname"
+                                name="firstname"
+                                placeholder="Enter first name"
+                                autocomplete
+                            >
+
+                            <small class="error-message" id="firstnameError"></small>
+                        </div>
+                        <!--Surname-->
+                        <div class="form-group">
+                            <label for="surname"> Surname </label>
+                            <input type="text"
+                                id="surname"
+                                name="surname"
+                                placeholder="Enter surname"
+                                autocomplete="family-name"
+                            >
+
+                            <small class="error-message"></small>
+                        </div>
+                    
+
+                    <!--ID Number-->
+                    <div class="form-group">
+                        <label>National ID number</label>
+
+                        <input type="text"
+                            id="idnumber"
+                            name="idnumber"
+                            placeholder="Enter your ID number"
+                            inputmode="numeric"
+                            maxlenght="8"
+                        >
+
+                        <small class="error-message" id="iderror"></small>
+                    </div>
+
+                    <!--Date of Birth-->
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+
+                        <input type="date"
+                            id="dob"
+                            name="dob"
+                        >
+
+                        <small class="error-message" id="dobError"></small>
+                    </div>
+
+                    <!--Phone Number-->
+                    <div class="form-group">
+                        <label for="phone"> Phone Number</label>
+
+                        <input type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="e.g 0746963838"
+                            autocomplete="tel"
+                        >
+
+                        <small class="error-message" id="phoneError"></small>
+                    </div>
+
+                    <!--Email Address-->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input type="email"
+                            id="email"
+                            name="email"
+                            placeholder="olwangu97@gmail.com"
+                            autocomplete="email"
+                        >
+
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+                    </div>
+
+                    <!--Account Information-->
+                    <div class="form-section">
+                        <h3>Account Information</h3>
+
+                        <!--Username-->
+                        <div class="form-group">
+                            <label for="username">Username</label>
+
+                            <input type="text"
+                                id="username"
+                                name="username"
+                                placeholder="Choose a username"
+                                autocomplete="username"
+                            >
+
+                            <small class="error-message" id="usernameError">
+                                
+                            </small>
+
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </main>
 
     </body>
 </html>
