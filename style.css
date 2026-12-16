@@ -1,0 +1,41 @@
+/* REGISTRATION PAGE MAIN CSS STYLESHEET*/
+
+/*GENERAL RESET*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*CSS VARIABLES */
+:root{
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    --background-color: #f1f5f9;
+    --card-background:#ffffff;
+
+    --text-color: #1e293b;
+    --muted-color: #64748b;
+
+    --border-color: #dbe2ea;
+    --error-color: #dc2626;
+    --success-color: #15803d;
+
+    --shadow: 0 15px 45px rgba(15, 23, 42, 0.10);
+}
+
+/*BODY STYLING*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e0ecff, #f8fafc, #dbeafe);
+    color: var(--text-color);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 15px;
+}
