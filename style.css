@@ -1,0 +1,381 @@
+/* REGISTRATION PAGE MAIN CSS STYLESHEET*/
+
+/*GENERAL RESET*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*CSS VARIABLES */
+:root{
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    --background-color: #f1f5f9;
+    --card-background:#ffffff;
+
+    --text-color: #1e293b;
+    --muted-color: #64748b;
+
+    --border-color: #dbe2ea;
+    --error-color: #dc2626;
+    --success-color: #15803d;
+
+    --shadow: 0 15px 45px rgba(15, 23, 42, 0.10);
+}
+
+/*BODY STYLING*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e0ecff, #f8fafc, #dbeafe);
+    color: var(--text-color);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 15px;
+}
+/*MAIN CONTAINER*/
+.registration-container {
+    width: 100%;
+    background: var(--card-background);
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    box-shadow: var(--shadow);
+    border:1px solid rgba(255, 255, 0.8);
+}
+
+/* FORM HEADER */
+.form-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo-icon {
+    width: 65px;
+    height: 65px;
+
+    background: #eff6ff;
+    color: var(--primary-color);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    margin: 0 auto 18px;
+}
+
+.form-header h1{
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.form-header p {
+    color: var(--muted-color);
+    font-size: 0.95rem;
+    line-height:1.6;
+}
+
+/*FORM SECTIONS*/
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h3 {
+    font-size: 1.05rem;
+    margin-bottom:22px;
+
+    color: var(--primary-color);
+
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/*FORM ROW*/
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/*FORM GROUP*/
+.form-group{
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+/*INPUT FIELDS*/
+.form-group input {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 14px;
+
+    border:1px solid var(--border-color);
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: var(--text-color);
+    font-size: 0.9rem;
+
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color:#94a3b8;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/*INVALID INPUT*/
+.form-group input.invalid{
+    border-color: var(--error-color);
+}
+
+/*PASSWORD*/
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 48px;
+}
+
+.toggle-password {
+    position: absolute;
+
+    right:13px;
+    top:50%;
+
+    transform: translateY(-50%);
+
+    border:none;
+    background: transparent;
+
+    color: var(--muted-color);
+
+    cursor: var(--muted-color);
+
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.toggle-password:hover{
+    color: var(--primary-color);
+}
+
+.passowrd-hint {
+    display: block;
+    margin-top: 7px;
+
+    font-size: 0.75rem;
+    color:var(--muted-color);
+}
+
+/*ERROR MESSAGES*/
+.error-message {
+    display: block;
+
+    color:var(--error-color);
+
+    font-size: 0.78rem;
+    margin-top: 6px;
+
+    min-height: 0;
+}
+
+/*TERMS AND CONDITIONS*/
+.terms-section {
+    margin-bottom: 25px;
+}
+.terms-label{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    font-size:0.85rem;
+    line-height: 1.6;
+
+    color: var(--muted-color);
+}
+
+.terms-label input {
+    margin-top: 4px;
+    accent-color: var(--primary-color);
+}
+
+.terms-label a{
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.terms-label a:hover {
+    text-decoration: underline;
+}
+
+/*FORM BUTTONS*/
+.form-buttons {
+    display: flex;
+    gap:15px;
+    margin-top: 25px;
+}
+
+.form-buttons button{
+    flex:1;
+
+    height: 50px;
+
+    border:none;
+    border-radius: 7px;
+
+    font-size: 0.9rem;
+    font-weight:700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/*SUBMIT BUTTON*/
+.submit-button {
+    background: var(--primary-color);
+    color:#ffffff;
+}
+
+.submit-button:hover{
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+/*RESET BUTTON*/
+.reset-button{
+    background: #e2e8f0;
+    color: #334155;
+}
+.reset-button:hover{
+    background:#cbd5e1;
+}
+
+/*SUCCESS MESSAGE*/
+.success-message{
+    display: none;
+
+    margin-top: 20px;
+    padding: 13px;
+
+    background: #f0fdf4;
+    color:var(--success-color);
+
+    border:1px solid #bbf7d0;
+    border-radius: 7px;
+
+    font-size:0.9rem;
+    text-align: center;
+}
+
+.success-message-show {
+    display: block;
+}
+
+/*ACCOUNT LINKS*/
+.account-links{
+    text-align: center;
+    margin-top: 28px;
+}
+.account-link > a {
+    display: inline-block;
+    margin-bottom: 18px;
+
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.account-links p {
+    font-size: 0.9rem;
+    color:var(--muted-color);
+}
+
+.account-links p a {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.account-links a:hover {
+    text-decoration: underline;
+}
+
+/*FORM FOOTER*/
+.form-footer {
+    text-align:center;
+
+    border-top: 1px solid var(--border-color);
+
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.form-footer p {
+    color: var(--muted-color);
+    font-size: 0.78rem;
+}
+
+/*RESPONSIVE DESIGN*/
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+        align-items:flex-start;
+    }
+    .registration-card {
+        padding: 28px 20px;
+    }
+    .form-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+}
+
+/*ACCESSIBILITY*/
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 30px;
+}
